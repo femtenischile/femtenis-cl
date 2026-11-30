@@ -11,6 +11,7 @@ import {getArticulosDe, getJugadorasConNotas} from '@/sanity/queries'
 export const metadata: Metadata = {
   title: 'Actualidad',
   description: 'Noticias, resultados y anuncios del tenis femenino chileno, dentro y fuera del país.',
+  alternates: {canonical: '/actualidad/'},
 }
 
 export default async function Actualidad() {

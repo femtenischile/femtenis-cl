@@ -20,7 +20,7 @@ type Props = {params: Promise<{pagina: string}>}
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {pagina} = await params
   const p = (await getPaginas()).find((x) => x.slug === pagina)
-  return p ? {title: p.antetitulo ?? p.titulo, description: p.bajada} : {}
+  return p ? {title: p.antetitulo ?? p.titulo, description: p.bajada, alternates: {canonical: `/${p.slug}/`}} : {}
 }
 
 const idDe = (t: string) =>

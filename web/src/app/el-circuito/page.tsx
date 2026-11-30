@@ -8,6 +8,7 @@ import {getPartidosSemana, getRanking, getTorneosProximos} from '@/sanity/querie
 export const metadata: Metadata = {
   title: 'El circuito',
   description: 'Ranking WTA de las chilenas, partidos de la semana y calendario de torneos.',
+  alternates: {canonical: '/el-circuito/'},
 }
 
 export default async function Circuito() {

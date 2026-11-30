@@ -16,7 +16,7 @@ type Props = {params: Promise<{slug: string}>}
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {slug} = await params
   const a = (await getAutoras()).find((x) => x.slug === slug)
-  return a ? {title: a.nombre, description: a.bio} : {}
+  return a ? {title: a.nombre, description: a.bio, alternates: {canonical: `/autoras/${a.slug}/`}} : {}
 }
 
 export default async function AutoraPage({params}: Props) {

@@ -19,7 +19,7 @@ type Props = {params: Promise<{slug: string}>}
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {slug} = await params
   const t = (await getTorneos()).find((x) => x.slug === slug)
-  return t ? {title: t.nombre, description: `${t.categoria} · ${t.sede}, ${t.ciudad} · ${t.superficie}`} : {}
+  return t ? {title: t.nombre, description: `${t.categoria} · ${t.sede}, ${t.ciudad} · ${t.superficie}`, alternates: {canonical: `/el-circuito/torneos/${t.slug}/`}} : {}
 }
 
 const ORDEN = ['Q1', 'Q2', 'Q3', 'R128', 'R64', 'R32', 'R16', 'QF', 'SF', 'F']

@@ -1,3 +1,4 @@
+import type {Metadata} from 'next'
 import Link from 'next/link'
 import {Arrow} from '@/components/Arrow'
 import {Carrusel} from '@/components/Carrusel'
@@ -7,6 +8,8 @@ import {StackedTournaments} from '@/components/Tournaments'
 import {fechaCorta} from '@/lib/fechas'
 import {FORMATO_LABEL, nombreCompleto, rutaArticulo} from '@/lib/textos'
 import {aTarjeta, getArticulos, getPartidosProximos, getPortada, getRanking, getTorneosProximos} from '@/sanity/queries'
+
+export const metadata: Metadata = {alternates: {canonical: '/'}}
 
 export default async function Inicio() {
   const [portada, articulos, ranking, torneos, partidos] = await Promise.all([

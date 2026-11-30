@@ -10,6 +10,7 @@ import {getArticulosDe, getPortada, getRanking} from '@/sanity/queries'
 export const metadata: Metadata = {
   title: 'Las tenistas',
   description: 'Las historias detrás del marcador. Perfiles, conversaciones y memoria del tenis femenino chileno.',
+  alternates: {canonical: '/las-tenistas/'},
 }
 
 export default async function LasTenistas() {
