@@ -38,7 +38,7 @@ export default async function Inicio() {
               <p>
                 <span className="badge badge--lime">{FORMATO_LABEL[destacado.formato]}</span>
               </p>
-              <h2 id="destacado" className="display-xl">
+              <h2 id="destacado" className="heading-xl">
                 <Link href={rutaArticulo(destacado)} style={{color: 'inherit', textDecoration: 'none'}}>
                   {destacado.titulo}
                 </Link>
