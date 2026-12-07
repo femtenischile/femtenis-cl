@@ -396,3 +396,4 @@ ul.plain,ol.plain{list-style:none;padding:0}
 .player__media .ph.ph-player{position:absolute;inset:0;width:100%;height:100%;border-radius:0}
 .player__media::after{content:"";position:absolute;inset:0 0 auto 0;height:45%;background:linear-gradient(rgba(30,7,61,.55),transparent);pointer-events:none}
 .player__rank{z-index:1}
+.display-xl--normal{text-transform:none;letter-spacing:.01em;line-height:1.08}
