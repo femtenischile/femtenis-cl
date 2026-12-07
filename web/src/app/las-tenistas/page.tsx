@@ -35,7 +35,7 @@ export default async function LasTenistas() {
           <article className="theme-dark" aria-labelledby="perfil-mes" style={{borderRadius: 28, overflow: 'hidden', display: 'flex', flexWrap: 'wrap'}}>
             <div style={{flex: '1 1 420px', padding: 48, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 20, alignItems: 'flex-start'}}>
               <p className="badge badge--lime">Perfil del mes</p>
-              <h2 id="perfil-mes" className="display-lg" style={{fontSize: 'clamp(36px, 4vw, 56px)'}}>
+              <h2 id="perfil-mes" className="display-lg titular-normal" style={{fontSize: 'clamp(36px, 4vw, 56px)'}}>
                 <Link href={rutaArticulo(perfil)} style={{color: 'inherit', textDecoration: 'none'}}>
                   {perfil.titulo}
                 </Link>
