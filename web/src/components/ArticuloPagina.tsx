@@ -123,7 +123,7 @@ export async function ArticuloPagina({seccion, slug}: {seccion: Seccion; slug: s
         <section className="section section--alt" aria-labelledby="h-relacionadas">
           <div className="container stack">
             <h2 id="h-relacionadas" className="display-md section-title">
-              Notas relacionadas
+              Noticias relacionadas
             </h2>
             <ul className="plain grid-3">
               {relacionadas.map((r) => (
